@@ -1,0 +1,28 @@
+{
+  "image": "art/atlas/ui_lifecycle_battle_0",
+  "lifecycle": "battle",
+  "size": {
+    "w": 158,
+    "h": 236
+  },
+  "frames": {
+    "art/ui/ui_component_question_mark": {
+      "x": 2,
+      "y": 2,
+      "w": 154,
+      "h": 232,
+      "originalW": 190,
+      "originalH": 285,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 154,
+      "rawH": 232,
+      "offsetX": -1,
+      "offsetY": 5.5,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "image": "art/atlas/ui_lifecycle_loading_0",
+  "lifecycle": "loading",
+  "size": {
+    "w": 174,
+    "h": 174
+  },
+  "frames": {
+    "art/ui/ui_loading_hatch_done": {
+      "x": 2,
+      "y": 2,
+      "w": 170,
+      "h": 170,
+      "originalW": 170,
+      "originalH": 170,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 170,
+      "rawH": 170,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "image": "art/atlas/ui_lifecycle_result_0",
+  "lifecycle": "result",
+  "size": {
+    "w": 639,
+    "h": 352
+  },
+  "frames": {
+    "art/ui/ui_result_victory_badge": {
+      "x": 2,
+      "y": 2,
+      "w": 336,
+      "h": 348,
+      "originalW": 384,
+      "originalH": 384,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 336,
+      "rawH": 348,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/ui/ui_result_defeat_badge": {
+      "x": 342,
+      "y": 2,
+      "w": 295,
+      "h": 348,
+      "originalW": 384,
+      "originalH": 384,
+      "rawX": 342,
+      "rawY": 2,
+      "rawW": 295,
+      "rawH": 348,
+      "offsetX": -0.5,
+      "offsetY": 0.0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

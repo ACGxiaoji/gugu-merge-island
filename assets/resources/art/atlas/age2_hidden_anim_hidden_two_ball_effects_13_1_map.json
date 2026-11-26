@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/age2_hidden_anim_hidden_two_ball_effects_13_1",
+  "size": {
+    "w": 430,
+    "h": 1322
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/effects/hidden_two_ball_blue_explosion_f4": {
+      "x": 2,
+      "y": 2,
+      "w": 426,
+      "h": 362,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -11.0,
+      "offsetY": -4.0,
+      "sourceX": 32,
+      "sourceY": 79,
+      "sourceHash": "83b28d1192ff187e5a77afd6bbc2a83bdb89706cc6b6848374576d3c69eb62a6",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/effects/hidden_two_ball_pink_explosion_f1": {
+      "x": 2,
+      "y": 368,
+      "w": 407,
+      "h": 366,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -12.5,
+      "offsetY": 17.0,
+      "sourceX": 40,
+      "sourceY": 56,
+      "sourceHash": "c2f9f2b58d8b34a192b64db064c1d85c61bd0ae3525287d6f1d78a1ee59d094f",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/effects/hidden_two_ball_pink_explosion_f4": {
+      "x": 2,
+      "y": 738,
+      "w": 363,
+      "h": 363,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.5,
+      "offsetY": 0.5,
+      "sourceX": 75,
+      "sourceY": 74,
+      "sourceHash": "2b06de85d6ac0b52e797cb37dcd308975c60c60d37712daee71b58b9ad0b29c8",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/effects/hidden_two_ball_blue_explosion_f1": {
+      "x": 2,
+      "y": 1105,
+      "w": 211,
+      "h": 215,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -0.5,
+      "sourceX": 150,
+      "sourceY": 149,
+      "sourceHash": "c34a1b32b152cb91a9e6bc1316d2f6eb001a0e2bd0544b876609737fc7c5b12f",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

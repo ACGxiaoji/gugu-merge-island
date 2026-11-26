@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_special_component_charcoal_skewer_chick_2_1",
+  "size": {
+    "w": 384,
+    "h": 302
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/age2/age2_special_component_charcoal_skewer_chick_player": {
+      "x": 2,
+      "y": 2,
+      "w": 380,
+      "h": 298,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -53.0,
+      "sourceX": 66,
+      "sourceY": 160,
+      "sourceHash": "8bdc67f692ffa504df0cdd2640a9aaaa01d3e634a75704506cdfbbd4eb2bd679",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

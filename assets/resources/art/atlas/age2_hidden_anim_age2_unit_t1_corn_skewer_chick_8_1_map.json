@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_unit_t1_corn_skewer_chick_8_1",
+  "size": {
+    "w": 408,
+    "h": 423
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age2_unit_t1_corn_skewer_chick_player_attack_f3": {
+      "x": 2,
+      "y": 2,
+      "w": 404,
+      "h": 419,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -20.5,
+      "sourceX": 54,
+      "sourceY": 67,
+      "sourceHash": "bf932b73592e948685b31b9825dfdc1837768910db1f57e304470ca8365aa447",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

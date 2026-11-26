@@ -1,0 +1,61 @@
+{
+  "image": "art/atlas/battle_anim_age3_special_delivery_chick_8_1",
+  "size": {
+    "w": 1048,
+    "h": 400
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age3_special_delivery_chick_player_idle_f4": {
+      "x": 2,
+      "y": 2,
+      "w": 349,
+      "h": 396,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 7.5,
+      "offsetY": -3.0,
+      "sourceX": 89,
+      "sourceY": 61,
+      "sourceHash": "c26f959251a520a372ff14defeea97b3ef78591b2f5b015ed956f1cb852660ff",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_special_delivery_chick_player_idle_f2": {
+      "x": 355,
+      "y": 2,
+      "w": 350,
+      "h": 384,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 11.0,
+      "offsetY": -8.0,
+      "sourceX": 92,
+      "sourceY": 72,
+      "sourceHash": "ef683010de8be1bfcd85834f3cc392d620f19037e5c75f7f117d1a74dda8b98d",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_special_delivery_chick_player_jump_f3": {
+      "x": 709,
+      "y": 2,
+      "w": 337,
+      "h": 382,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 5.5,
+      "offsetY": 9.0,
+      "sourceX": 93,
+      "sourceY": 56,
+      "sourceHash": "61c2c91e4c368bf5c5db96413e355b07e31aa4b4a4511ca597a45abfa8b4908f",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/battle_anim_age3_unit_t5_ketchup_chick_13_1",
+  "size": {
+    "w": 399,
+    "h": 361
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age3_unit_t5_ketchup_chick_player_death_f2": {
+      "x": 2,
+      "y": 2,
+      "w": 395,
+      "h": 357,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -53.5,
+      "sourceX": 58,
+      "sourceY": 131,
+      "sourceHash": "fda83d0547e27c3b51ef179273ed37b73dae8013e2cf1bccbdca081fcfae42a4",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "image": "art/atlas/ui_lifecycle_start_0",
+  "lifecycle": "start",
+  "size": {
+    "w": 1504,
+    "h": 752
+  },
+  "frames": {
+    "art/ui/ui_collection_book_icon": {
+      "x": 2,
+      "y": 2,
+      "w": 424,
+      "h": 419,
+      "originalW": 512,
+      "originalH": 512,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 424,
+      "rawH": 419,
+      "offsetX": 0,
+      "offsetY": 2.5,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/ui/ui_start_cookie_pressed": {
+      "x": 430,
+      "y": 2,
+      "w": 1072,
+      "h": 397,
+      "originalW": 1080,
+      "originalH": 405,
+      "rawX": 430,
+      "rawY": 2,
+      "rawW": 1072,
+      "rawH": 397,
+      "offsetX": 0,
+      "offsetY": 0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/ui/ui_start_cookie_normal": {
+      "x": 2,
+      "y": 425,
+      "w": 1072,
+      "h": 325,
+      "originalW": 1080,
+      "originalH": 334,
+      "rawX": 2,
+      "rawY": 425,
+      "rawW": 1072,
+      "rawH": 325,
+      "offsetX": 0,
+      "offsetY": -0.5,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "image": "art/atlas/chick_ui_atlas_clean",
+  "size": {
+    "w": 1536,
+    "h": 512
+  },
+  "frames": {
+    "cardFrame": {
+      "x": 8,
+      "y": 8,
+      "w": 296,
+      "h": 264,
+      "originalW": 296,
+      "originalH": 264
+    },
+    "deploySlot": {
+      "x": 312,
+      "y": 8,
+      "w": 296,
+      "h": 124,
+      "originalW": 296,
+      "originalH": 124
+    },
+    "buttonFood": {
+      "x": 8,
+      "y": 280,
+      "w": 512,
+      "h": 108,
+      "originalW": 512,
+      "originalH": 108
+    },
+    "progressTrack": {
+      "x": 8,
+      "y": 396,
+      "w": 512,
+      "h": 64,
+      "originalW": 512,
+      "originalH": 64
+    },
+    "infoBoard": {
+      "x": 808,
+      "y": 416,
+      "w": 720,
+      "h": 80,
+      "originalW": 720,
+      "originalH": 80
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "image": "art/atlas/dog_chicken_anim_1",
+  "size": {
+    "w": 675,
+    "h": 339
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_attack_1": {
+      "x": 2,
+      "y": 2,
+      "w": 336,
+      "h": 332,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -66.0,
+      "sourceX": 88,
+      "sourceY": 156,
+      "sourceHash": "44f93d2f6a37a0db816ce01921e41ec6af72c17070800e9c8bbee23529d6ff40",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_run_3": {
+      "x": 342,
+      "y": 2,
+      "w": 331,
+      "h": 335,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -64.5,
+      "sourceX": 90,
+      "sourceY": 153,
+      "sourceHash": "bef9093743853790fbde1c9aff7d0129ad5ff3ec374ae021f6a31904147eeaff",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

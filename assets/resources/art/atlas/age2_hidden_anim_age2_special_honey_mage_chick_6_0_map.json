@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_special_honey_mage_chick_6_0",
+  "size": {
+    "w": 470,
+    "h": 1832
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age2_special_honey_mage_chick_player_ranged_f3": {
+      "x": 2,
+      "y": 2,
+      "w": 466,
+      "h": 454,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -3.0,
+      "sourceX": 23,
+      "sourceY": 32,
+      "sourceHash": "1722976161127bb7a8376f2c26fa496531aa760ab4bdaba2bb13b8acd35bf72f",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_special_honey_mage_chick_player_ranged_f2": {
+      "x": 2,
+      "y": 460,
+      "w": 465,
+      "h": 454,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.5,
+      "offsetY": -4.0,
+      "sourceX": 24,
+      "sourceY": 33,
+      "sourceHash": "7b2d5c698906fe9f024324ba844d54f41d741ea5408e1d607a2a00a24b0f79cf",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_special_honey_mage_chick_player_ranged_f4": {
+      "x": 2,
+      "y": 918,
+      "w": 450,
+      "h": 454,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -3.0,
+      "sourceX": 31,
+      "sourceY": 32,
+      "sourceHash": "aaee8367575379b81afb364f2a9a71197b1b5cf592828fe2d45782a099620204",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_special_honey_mage_chick_player_ranged_f1": {
+      "x": 2,
+      "y": 1376,
+      "w": 440,
+      "h": 454,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -3.0,
+      "sourceX": 36,
+      "sourceY": 32,
+      "sourceHash": "725f5b82bbda340b0f17f2414c9fd780a9e766d4ddaf77ab28e67b81dee4f9f1",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

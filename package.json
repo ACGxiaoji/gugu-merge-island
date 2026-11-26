@@ -1,0 +1,14 @@
+{
+  "name": "gugu-merge-island",
+  "version": "3.8.8",
+  "description": "咕咕合成岛：合成兵种与横向基地攻防 Demo",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "8b70d115-971c-47ef-868d-7d4e50f4c224",
+  "scripts": {
+    "typecheck": "node tools/typecheck.cjs",
+    "test": "node tools/run_tests.cjs",
+    "check": "node tools/typecheck.cjs && node tools/run_tests.cjs"
+  }
+}

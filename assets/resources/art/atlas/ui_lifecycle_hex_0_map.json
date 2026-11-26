@@ -1,0 +1,28 @@
+{
+  "image": "art/atlas/ui_lifecycle_hex_0",
+  "lifecycle": "hex",
+  "size": {
+    "w": 421,
+    "h": 412
+  },
+  "frames": {
+    "art/ui/ui_hex_refresh_chip": {
+      "x": 2,
+      "y": 2,
+      "w": 417,
+      "h": 408,
+      "originalW": 432,
+      "originalH": 432,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 417,
+      "rawH": 408,
+      "offsetX": -2.5,
+      "offsetY": 2,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

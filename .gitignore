@@ -1,0 +1,24 @@
+# Cocos Creator
+/library/
+/temp/
+/local/
+/build/
+/profiles/
+/output/
+/tmp/
+/node_modules/
+
+# Secrets & packaging keys
+/tools/package-private-keys/
+*.key
+*.pem
+
+# Local artifacts
+/desktop/
+/backups/
+/qa-chrome-profile/
+*.log
+*.bak
+*.orig
+.DS_Store
+__pycache__/

@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/battle_anim_age3_unit_t3_donut_chick_11_0",
+  "size": {
+    "w": 412,
+    "h": 414
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/age3/age3_unit_t3_donut_chick_player": {
+      "x": 2,
+      "y": 2,
+      "w": 408,
+      "h": 410,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -27.0,
+      "sourceX": 52,
+      "sourceY": 78,
+      "sourceHash": "f61118f51f1f1d2604e37e135e45bab1f367425c16360fe1a4ab798ee74ea0b4",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

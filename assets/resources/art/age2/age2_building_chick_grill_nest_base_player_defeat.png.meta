@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb@6c48a",
+      "displayName": "age2_building_chick_grill_nest_base_player_defeat",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb@f9941",
+      "displayName": "age2_building_chick_grill_nest_base_player_defeat",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0.0,
+        "offsetY": 4.0,
+        "trimX": 47,
+        "trimY": 12,
+        "width": 418,
+        "height": 352,
+        "rawWidth": 512,
+        "rawHeight": 384,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -209.0,
+            -176.0,
+            0,
+            209.0,
+            -176.0,
+            0,
+            -209.0,
+            176.0,
+            0,
+            209.0,
+            176.0,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            47,
+            372,
+            465,
+            372,
+            47,
+            20,
+            465,
+            20
+          ],
+          "nuv": [
+            0.091796875,
+            0.052083333333333336,
+            0.908203125,
+            0.052083333333333336,
+            0.091796875,
+            0.96875,
+            0.908203125,
+            0.96875
+          ],
+          "minPos": [
+            -209.0,
+            -176.0,
+            0
+          ],
+          "maxPos": [
+            209.0,
+            176.0,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "a9c3ab07-e0f8-4f44-ba2b-4521dc6a7fbb@6c48a"
+  }
+}

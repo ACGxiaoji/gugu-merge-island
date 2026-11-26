@@ -1,0 +1,44 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_special_spicy_turkey_7_2",
+  "size": {
+    "w": 816,
+    "h": 394
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age2_special_spicy_turkey_player_enrage_f1": {
+      "x": 2,
+      "y": 2,
+      "w": 415,
+      "h": 386,
+      "originalW": 768,
+      "originalH": 592,
+      "offsetX": 1.5,
+      "offsetY": -11.0,
+      "sourceX": 178,
+      "sourceY": 114,
+      "sourceHash": "101bb6812bdde4cdbe444891f0633215b12e64ec9ce30d6137abf36f7dbf1581",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_special_spicy_turkey_player_enrage_f3": {
+      "x": 421,
+      "y": 2,
+      "w": 393,
+      "h": 390,
+      "originalW": 768,
+      "originalH": 592,
+      "offsetX": -0.5,
+      "offsetY": -9.0,
+      "sourceX": 187,
+      "sourceY": 110,
+      "sourceHash": "666112bbec8990bed09391c3edd5a1d6946ae63b20d1b5cdbfc047e7f6b8e99b",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/battle_anim_age3_unit_t4_pizza_chick_12_1",
+  "size": {
+    "w": 318,
+    "h": 358
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age3_unit_t4_pizza_chick_player_ranged_f4": {
+      "x": 2,
+      "y": 2,
+      "w": 314,
+      "h": 354,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -84.0,
+      "offsetY": -6.0,
+      "sourceX": 15,
+      "sourceY": 85,
+      "sourceHash": "dd3f61d25f74b4f581035301530dabab4e6b55f3d2d780e50d27ee2988d6083c",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

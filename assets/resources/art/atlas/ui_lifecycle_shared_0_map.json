@@ -1,0 +1,64 @@
+{
+  "image": "art/atlas/ui_lifecycle_shared_0",
+  "lifecycle": "shared",
+  "size": {
+    "w": 1202,
+    "h": 397
+  },
+  "frames": {
+    "art/ui/ui_hex_economy_feed_scoop": {
+      "x": 2,
+      "y": 2,
+      "w": 214,
+      "h": 247,
+      "originalW": 214,
+      "originalH": 254,
+      "rawX": 2,
+      "rawY": 2,
+      "rawW": 214,
+      "rawH": 247,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/ui/ui_loading_track_filled": {
+      "x": 220,
+      "y": 2,
+      "w": 980,
+      "h": 142,
+      "originalW": 980,
+      "originalH": 144,
+      "rawX": 220,
+      "rawY": 2,
+      "rawW": 980,
+      "rawH": 142,
+      "offsetX": 0,
+      "offsetY": 0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/ui/ui_loading_track_empty": {
+      "x": 2,
+      "y": 253,
+      "w": 978,
+      "h": 142,
+      "originalW": 980,
+      "originalH": 144,
+      "rawX": 2,
+      "rawY": 253,
+      "rawW": 978,
+      "rawH": 142,
+      "offsetX": 0,
+      "offsetY": 0,
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

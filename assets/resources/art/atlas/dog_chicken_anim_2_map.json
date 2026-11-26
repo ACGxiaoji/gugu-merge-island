@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/dog_chicken_anim_2",
+  "size": {
+    "w": 770,
+    "h": 643
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_death_2": {
+      "x": 2,
+      "y": 2,
+      "w": 381,
+      "h": 339,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -62.5,
+      "sourceX": 65,
+      "sourceY": 149,
+      "sourceHash": "744d8b6dfbd07ac83270d1b54767006ba395df08c3f8cfd40151582f38a67046",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_death_4": {
+      "x": 387,
+      "y": 2,
+      "w": 381,
+      "h": 187,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -138.5,
+      "sourceX": 65,
+      "sourceY": 301,
+      "sourceHash": "931b894e9dc1252cf4120154732bec08b14e869225689e8506f5ef4ede0dece2",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_death_1": {
+      "x": 387,
+      "y": 193,
+      "w": 363,
+      "h": 346,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -59.0,
+      "sourceX": 74,
+      "sourceY": 142,
+      "sourceHash": "b9a981d1b0d091e1e931004f870d5a1dec52552c6be8a68049372232d137f5d5",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/special/hidden_dog_chicken/hidden_dog_chicken_death_3": {
+      "x": 2,
+      "y": 345,
+      "w": 357,
+      "h": 296,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -84.0,
+      "sourceX": 77,
+      "sourceY": 192,
+      "sourceHash": "8324b657d0934fc55ddef2694dc080e1c5e38b6ec3d16df41c3ceb1cc958ee10",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_unit_t4_pot_lid_tank_10_1",
+  "size": {
+    "w": 785,
+    "h": 742
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age2_unit_t4_pot_lid_tank_player_walk_f1": {
+      "x": 2,
+      "y": 2,
+      "w": 391,
+      "h": 367,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -52.5,
+      "sourceX": 60,
+      "sourceY": 125,
+      "sourceHash": "0ee7de79bf15f5aa9c1e7a75f5f4f076235ea87b24279c7e23ca62575596183a",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t4_pot_lid_tank_player_idle_f3": {
+      "x": 397,
+      "y": 2,
+      "w": 386,
+      "h": 367,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -52.5,
+      "sourceX": 63,
+      "sourceY": 125,
+      "sourceHash": "6226aa43c8aa3a219a05643b7cd36f285910be105f61793dd68992460b726fcc",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t4_pot_lid_tank_player_idle_f2": {
+      "x": 2,
+      "y": 373,
+      "w": 381,
+      "h": 367,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -52.5,
+      "sourceX": 65,
+      "sourceY": 125,
+      "sourceHash": "013f0715b54a3d76564f6af5e080562a70e1d4b1988d67510494b9656840fcfb",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t4_pot_lid_tank_player_walk_f2": {
+      "x": 387,
+      "y": 373,
+      "w": 356,
+      "h": 367,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -52.5,
+      "sourceX": 78,
+      "sourceY": 125,
+      "sourceHash": "ed40344b8d0e70313c33b11ea8b3a2d1603619926d809103c065c5231936054a",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

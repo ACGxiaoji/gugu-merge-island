@@ -1,0 +1,27 @@
+{
+  "image": "art/atlas/battle_anim_age3_special_component_delivery_chick_3_0",
+  "size": {
+    "w": 429,
+    "h": 436
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/age3/age3_special_component_delivery_chick_player": {
+      "x": 2,
+      "y": 2,
+      "w": 425,
+      "h": 432,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -9.5,
+      "offsetY": -3,
+      "sourceX": 34,
+      "sourceY": 43,
+      "sourceHash": "50eb9cc678b076119e5f4893a69dae3f3dc70f62f99f61f3d95c23decbb26e52",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

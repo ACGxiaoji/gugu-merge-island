@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/age2_hidden_anim_age2_unit_t5_corn_cannon_chick_11_1",
+  "size": {
+    "w": 420,
+    "h": 1461
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age2_unit_t5_corn_cannon_chick_player_move_f2": {
+      "x": 2,
+      "y": 2,
+      "w": 414,
+      "h": 425,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -5.0,
+      "offsetY": -33.5,
+      "sourceX": 44,
+      "sourceY": 77,
+      "sourceHash": "12bb3c2edee799b3934478cd79523f5a8df9a2427000deda1e6614e01195de4f",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t5_corn_cannon_chick_player_attack_f2": {
+      "x": 2,
+      "y": 431,
+      "w": 416,
+      "h": 350,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -19.0,
+      "sourceX": 48,
+      "sourceY": 100,
+      "sourceHash": "e0413dd259e555e0efcd78835196116493bb16717044cb193a003ed991115901",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t5_corn_cannon_chick_player_attack_f4": {
+      "x": 2,
+      "y": 785,
+      "w": 397,
+      "h": 350,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.5,
+      "offsetY": -19.0,
+      "sourceX": 58,
+      "sourceY": 100,
+      "sourceHash": "45e0d188d9293260fbf2f3a880005b4c2b7e8628edf92636d4836e846ea20603",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age2_unit_t5_corn_cannon_chick_player_melee_f1": {
+      "x": 2,
+      "y": 1139,
+      "w": 382,
+      "h": 320,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 12.0,
+      "offsetY": -20.0,
+      "sourceX": 77,
+      "sourceY": 116,
+      "sourceHash": "1854f56f6e43a00914d0214382d504faab44186b8b66fea516fe603e9b83bd36",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

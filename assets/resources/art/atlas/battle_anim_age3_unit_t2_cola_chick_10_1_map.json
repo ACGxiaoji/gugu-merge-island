@@ -1,0 +1,61 @@
+{
+  "image": "art/atlas/battle_anim_age3_unit_t2_cola_chick_10_1",
+  "size": {
+    "w": 748,
+    "h": 578
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age3_unit_t2_cola_chick_player_death_f2": {
+      "x": 2,
+      "y": 2,
+      "w": 384,
+      "h": 401,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -31.5,
+      "sourceX": 64,
+      "sourceY": 87,
+      "sourceHash": "6ebad7f9ea954d295a599acbc9ca41b6a621a6cb7f3cd6356f97c96446b670dd",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_unit_t2_cola_chick_player_ranged_f2": {
+      "x": 390,
+      "y": 2,
+      "w": 321,
+      "h": 380,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -42.0,
+      "sourceX": 95,
+      "sourceY": 108,
+      "sourceHash": "02909f9e1dae28736bf8d19a4b3d2468279f1191929d711c08700c214e4e0f25",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_unit_t2_cola_chick_player_death_f4": {
+      "x": 390,
+      "y": 386,
+      "w": 356,
+      "h": 190,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": 0.0,
+      "offsetY": -137.0,
+      "sourceX": 78,
+      "sourceY": 298,
+      "sourceHash": "e1a4c6e165bf9835880f076f38940eb39a19ac4bdf1533808c885eb813d1be3c",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}

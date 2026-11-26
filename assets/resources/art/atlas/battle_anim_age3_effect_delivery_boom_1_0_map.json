@@ -1,0 +1,78 @@
+{
+  "image": "art/atlas/battle_anim_age3_effect_delivery_boom_1_0",
+  "size": {
+    "w": 965,
+    "h": 560
+  },
+  "lifecycle": "battle",
+  "frames": {
+    "art/anim/age3_effect_delivery_boom_f4": {
+      "x": 2,
+      "y": 2,
+      "w": 483,
+      "h": 192,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -3.5,
+      "offsetY": -68.0,
+      "sourceX": 11,
+      "sourceY": 228,
+      "sourceHash": "2d33c92891a494473310f91f60a8cecc6aac05ed47276e56ac0553ebe05da85d",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_effect_delivery_boom_f2": {
+      "x": 489,
+      "y": 2,
+      "w": 474,
+      "h": 279,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -11.0,
+      "offsetY": -25.5,
+      "sourceX": 8,
+      "sourceY": 142,
+      "sourceHash": "1f4dd187a0a987e5f5628e9bf7d986df9e106dc9f2b9c16628d8b801ecc1220c",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_effect_delivery_boom_f1": {
+      "x": 2,
+      "y": 198,
+      "w": 472,
+      "h": 352,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -20.0,
+      "offsetY": 13.0,
+      "sourceX": 0,
+      "sourceY": 67,
+      "sourceHash": "e93b2a0ac1ba3f7139737a34310f78db2fff8071bbdf48d260c944471c925e62",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    },
+    "art/anim/age3_effect_delivery_boom_f3": {
+      "x": 478,
+      "y": 285,
+      "w": 465,
+      "h": 273,
+      "originalW": 512,
+      "originalH": 512,
+      "offsetX": -0.5,
+      "offsetY": -25.5,
+      "sourceX": 23,
+      "sourceY": 145,
+      "sourceHash": "4d9b4f9cfaa2ff663914d273d83cca4adb177cb962a33d7ff0a8e1eaaa329b75",
+      "insetTop": 0,
+      "insetBottom": 0,
+      "insetLeft": 0,
+      "insetRight": 0
+    }
+  }
+}
