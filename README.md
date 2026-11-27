@@ -40,10 +40,17 @@ Cocos Creator 3.8.8 + TypeScript 竖屏 2D 原型，验证“战争进化史式�
 
 ## 打开和运行
 
-1. 在 Cocos Dashboard 中导入 `E:\code\merge_age_legion_cocos`。
-2. 使用 Cocos Creator 3.8.8 打开工程。
-3. 打开 `assets/scenes/Main.scene`。
-4. 点击编辑器顶部的浏览器预览按钮。
+1. 下载本仓库：点页面右上角绿色 **Code → Download ZIP**，或 `git clone`。
+2. 安装 **Cocos Creator 3.8.8**（通过 Cocos Dashboard）。
+3. 在 Dashboard 中 **导入** 本仓库根目录（包含 `assets`、`settings`、`package.json` 的那一层）。
+4. 打开 `assets/scenes/Main.scene`。
+5. 点击编辑器顶部的 **浏览器预览** 按钮。
+
+> 仓库不包含 `library/`、`temp/`、`build/`，首次导入后 Cocos 会自动生成，属正常现象。
+
+## 在线体验
+
+微信搜索小游戏 **《咕咕合成岛》** 可直接试玩。
 
 像素美术生成规格和豆包提示词见 `ART_PROMPTS.md`。只使用官方允许导出的原图或无水印素材。
 
